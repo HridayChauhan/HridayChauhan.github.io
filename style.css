@@ -167,3 +167,7 @@ body:has(dialog[open])>*:not(dialog),dialog .close,.case-actions,#link-info,dial
 body:has(dialog[open]),dialog[open]{background:white;position:static;overflow:visible;max-height:none;width:auto;border:0;color:black;--text:#333;--blue:#1756ab;--border:#aaa}
 .story{padding:0}.story:before{content:"Hriday Chauhan   /   Portfolio";display:block;margin-bottom:16px;color:#1756ab}
 }
+.portrait {
+    scale: 0.75;
+    transform-origin: bottom center;
+}
