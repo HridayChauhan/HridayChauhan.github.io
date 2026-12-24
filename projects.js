@@ -3,6 +3,7 @@
 const projects = [
  {
   id:'cardiac-risk', title:'Cardiovascular risk prediction', category:'Machine learning', tile:0,
+  repo:'https://github.com/HridayChauhan/Cardiovascular-Disease-Prediction-and-Risk-Profiling',
   summary:'Two ways to study heart disease using 70,000 clinical records and a separate collection of cardiac MRI scans.',
   tags:['Python','PyTorch','XGBoost','SHAP'],
   sections:[
@@ -33,6 +34,7 @@ const projects = [
  },
  {
   id:'auction-house', title:'Auction house inventory', category:'Software', tile:3,
+  repo:'https://github.com/HridayChauhan/Auction-House-Inventory-Management-System',
   summary:'A Java desktop application for managing auction lots, validating records and generating valuation reports.',
   tags:['Java 17','Swing','JUnit 5','Maven'],
   sections:[
